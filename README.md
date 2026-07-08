@@ -1,11 +1,13 @@
 ---
 title: Stats Service
-emoji: 🚀
-colorFrom: green
-colorTo: indigo
+emoji: 📊
+colorFrom: blue
+colorTo: green
 sdk: docker
+app_port: 7860
 pinned: false
-license: mit
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+# Stats Service
+
+FastAPI service computing descriptive statistics with strict per-origin CORS.
